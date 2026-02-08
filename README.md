@@ -1,0 +1,2 @@
+# shortcuts
+shortcuts for google
